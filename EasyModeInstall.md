@@ -27,7 +27,7 @@ esp-web-install-button button:hover {
 
 Load the ESPHome firmware onto your TrampleTek Blue or SlumberTek straight from this page using [ESP Web Tools](https://esphome.github.io/esp-web-tools/). Your browser talks to the device over the USB cable, so there is nothing to download or install on your computer.
 
-> **Home Assistant power users:** you may prefer to jump to [Manual Installation](https://docs.asc.com/Manual-Installation/mat_install.html) and alter the directions and files as you need. If you are not a Home Assistant power-user yet, then these instructions are for you.
+> **Home Assistant power users:** you may prefer [Manual Installation](https://docs.asc.com/Manual-Installation/), which builds the firmware in ESPHome Device Builder and links to the full YAML. If you are not a Home Assistant power-user yet, then these instructions are for you.
 
 > **Heads up:** Easy Mode installation depends on web-based tools that might change. If this mode works, great(!), you can skip the Manual Install section entirely. If this doesn't work, jump to the [Manual Installation](https://docs.asc.com/Manual-Installation/) section.
 
@@ -36,7 +36,7 @@ Load the ESPHome firmware onto your TrampleTek Blue or SlumberTek straight from 
 ## What you'll need
 
 - **Your device and the USB cable that came in the box.** The cable has to carry **data** — charge-only cables are a very common source of grief.
-- **A computer running Google Chrome or Microsoft Edge.** ESP Web Tools does not work in Safari or Firefox, and it does not work on a phone or tablet.
+- **A computer running Google Chrome or Microsoft Edge.** ESP Web Tools does not work in Safari or Firefox, and it does not work on a phone or tablet. No Chrome or Edge computer? Use [Manual Installation](https://docs.asc.com/Manual-Installation/) and plug the device into your Home Assistant machine instead.
 - **Your 2.4 GHz Wi-Fi name and password.** These devices do **not** support 5 GHz networks.
 - **Home Assistant with the ESPHome add-on installed.** See [Requirements](https://docs.asc.com/requirements.html) if you don't have that running yet.
 
@@ -196,7 +196,7 @@ Once the firmware is installed, here's where the device physically goes.
 - **Easy Mode just won't work:** [Manual Installation](https://docs.asc.com/Manual-Installation/)
 
 ## Next Steps
-If this worked, then you can **SKIP** the Manual Installation section and move directly to understanding the [UI elements of TrampleTek Blue](https://docs.asc.com/usingHAui.html) or the [UI elements of SlumberTek](https://docs.asc.com/SlumberTek.html)
+If this worked, you don't need the Manual Installation page. Move directly to understanding the [UI elements of TrampleTek Blue](https://docs.asc.com/usingHAui.html) or the [UI elements of SlumberTek](https://docs.asc.com/SlumberTek.html)
 
 If you want to take full control of your TrampleTek Blue or SlumberTek then check out these optional instructions [(Optional) Taking Control of your device in ESPHome](https://docs.asc.com/esphometakecontrol.html)
 

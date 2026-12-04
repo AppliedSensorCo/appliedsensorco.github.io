@@ -21,6 +21,6 @@ Once you get Home Assistant running you will need to add the [ESPHome](https://e
 
 ## Next Steps
 
-Now with Home Assistant and ESPHome setup and ready, we can either try [Easy Mode Installation](https://docs.asc.com/EasyModeInstall.html) or, if you're a power Home Assistant user and plan to skip most of the instructions make sure to check out [critical fix](https://docs.asc.com/Manual-Installation/critical_wifi.html) before looking over the more detailed [Manual Installation](https://docs.asc.com/Manual-Installation/).
+Now with Home Assistant and ESPHome setup and ready, start with [Easy Mode Installation](https://docs.asc.com/EasyModeInstall.html). If Easy Mode won't work for you, or you'd rather build the firmware yourself in ESPHome Device Builder, use [Manual Installation](https://docs.asc.com/Manual-Installation/) instead.
 
 Please join the [ASC Discord server](https://discord.gg/cB9P6NmYJg) if you have questions or comments about this page.
