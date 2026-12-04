@@ -100,7 +100,7 @@ Click **Save**.
 
 <img src="/images/manual_3_compiling.png" width="500" alt="Compiling firmware">
 
-*These pictures are from **Plug into this computer**. If you pick **Plug into your Home Assistant server**, you'll choose a port first and the build shows up as a log window, so it looks a little different. The steps are below.*
+*The compiling picture above is from **Plug into this computer**. With **Plug into your Home Assistant server**, you pick a port first and the build shows up as a scrolling log instead, so it looks a little different.*
 
 ### If you picked "Plug into this computer"
 - When it says **Firmware built**, click **Open USB flasher**. A new tab opens.
@@ -136,7 +136,7 @@ The device doesn't know your Wi-Fi yet, so about a minute after the install it s
 
 To connect it:
 
-- **Put your phone in airplane mode, then turn just Wi-Fi back on.** The hotspot has no internet, and without this your phone may quietly jump back to your home network.
+- **Put your phone, tablet or laptop in airplane mode, then turn just Wi-Fi back on.** The hotspot has no internet, and without this your device may quietly jump back to your home network.
 - Join the hotspot (there's no password).
 - A sign-in page should pop up. If it doesn't, open a browser and go to **http://192.168.4.1**.
 - Tap your Wi-Fi network in the list (or type its name), type your password, and click **Save**. The device restarts and joins your network.
