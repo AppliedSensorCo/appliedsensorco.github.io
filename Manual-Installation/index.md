@@ -29,12 +29,15 @@ You'll end up with the **same ASC firmware** as Easy Mode, and you'll still get 
 - In Home Assistant, open **ESPHome Builder** from the sidebar.
 - Click **+ Create device**, then **Advanced set up options**, then **Empty Configuration**.
 
-<!-- SCREENSHOT: images/manual_1_create_device.png
-     "Create configuration" dialog with "Advanced set up options" expanded and "Empty Configuration" visible -->
+<img src="/images/manual_1_create_device.png" width="600" alt="Create device, Advanced set up options, Empty Configuration">
 
 - Type any name you like, for example **Bedroom SlumberTek**, and click **Finish setup**.
 
-This name is only used for the file in Device Builder. In Home Assistant your device will show up as **SlumberTek xxxxxx** or **TTBlue xxxxxx**, where xxxxxx is the end of its MAC address, so every device gets a unique name. You can pick a nicer name in step 2 or rename it in Home Assistant afterwards.
+<img src="/images/manual_1b_device_name.png" width="450" alt="Device name box and Finish setup button">
+
+**Why any name works:** in step 2 you'll replace all of the starter code, including the name Device Builder makes from what you type here. So this name only ends up as the file name in your Device Builder list, which helps you tell your devices apart there.
+
+In Home Assistant your device will show up as **SlumberTek xxxxxx** or **TTBlue xxxxxx**, where xxxxxx is the end of its MAC address, so every device gets a unique name. You can pick a nicer name in step 2 or rename it in Home Assistant afterwards.
 
 ---
 
@@ -74,8 +77,7 @@ wifi:
 
 Click **Save**.
 
-<!-- SCREENSHOT: images/manual_2_paste_code.png
-     Device Builder editor showing the SlumberTek block pasted in, Save button visible -->
+<img src="/images/manual_2_paste_code.png" width="600" alt="Device Builder editor with the SlumberTek code pasted in and the Save button">
 
 ### What these lines do
 - **`packages:`** pulls ASC's firmware straight from our GitHub, the same code Easy Mode installs.
@@ -92,25 +94,34 @@ Click **Save**.
   - **Plug into this computer** if it's plugged into the computer you're using right now (Chrome or Edge only).
   - **Plug into your Home Assistant server** if it's plugged into your Home Assistant machine.
 
-<!-- SCREENSHOT: images/manual_3_install_options.png
-     "How do you want to install the firmware?" dialog showing the three options -->
+<img src="/images/manual_3_install_options.png" width="400" alt="Install options: Plug into this computer or Plug into your Home Assistant server">
 
 - Wait for the build. **The first one takes 5 minutes or more**, and you'll mostly see a spinning circle. That's normal, it's building the firmware from scratch.
 
+<img src="/images/manual_3_compiling.png" width="500" alt="Compiling firmware">
+
+*These pictures are from **Plug into this computer**. If you pick **Plug into your Home Assistant server**, you'll choose a port first and the build shows up as a log window, so it looks a little different. The steps are below.*
+
 ### If you picked "Plug into this computer"
 - When it says **Firmware built**, click **Open USB flasher**. A new tab opens.
-- Click **Connect & install** and pick your device's port. On most computers it's called **USB JTAG/serial debug unit**. If you're not sure which one it is, unplug the device and plug it back in while the list is open, and watch which one disappears and comes back.
-- Keep that tab in front until it finishes. Switching tabs can interrupt the install.
 
-<!-- SCREENSHOT: images/manual_3a_open_usb_flasher.png   ("Firmware built" with the Open USB flasher button) -->
-<!-- SCREENSHOT: images/manual_3b_connect_install.png    (ESPHome Web "Connect & install" page) -->
-<!-- SCREENSHOT: images/manual_3c_serial_port.png        (Chrome serial port picker, USB JTAG/serial debug unit highlighted) -->
+<img src="/images/manual_3a_open_usb_flasher.png" width="450" alt="Firmware built, Open USB flasher button">
+
+- Click **Connect & install**.
+
+<img src="/images/manual_3b_connect_install.png" width="450" alt="ESPHome Web Connect and install button">
+
+- Pick your device's port and click **Connect**. On most computers it's called **USB JTAG/serial debug unit**, and the COM number will be different on yours. If you're not sure which one it is, unplug the device and plug it back in while the list is open, and watch which one disappears and comes back.
+
+<img src="/images/manual_3c_serial_port.png" width="400" alt="Serial port list with USB JTAG/serial debug unit selected and the Connect button">
+
+- Keep that tab in front until it finishes. Switching tabs can interrupt the install.
 
 ### If you picked "Plug into your Home Assistant server"
 - Device Builder shows a list of serial ports on your Home Assistant machine. Pick the one tagged **ESP DEVICE** (usually **/dev/ttyACM0**, called **USB JTAG/serial debug unit**).
 - When it finishes, Device Builder switches to the device's logs. Seeing **Network not connected** there is expected, the device gets your Wi-Fi in the next step.
 
-<!-- SCREENSHOT: images/manual_3d_ha_serial_port.png   (Device Builder "Select a serial port" with /dev/ttyACM0 ESP DEVICE) -->
+<img src="/images/manual_3d_ha_logs.png" width="600" alt="Device logs showing Network not connected">
 
 If the install won't start or times out, put the device into [Boot Mode](https://docs.asc.com/bootmode.html) and try again.
 
@@ -128,7 +139,9 @@ To connect it:
 - **Put your phone in airplane mode, then turn just Wi-Fi back on.** The hotspot has no internet, and without this your phone may quietly jump back to your home network.
 - Join the hotspot (there's no password).
 - A sign-in page should pop up. If it doesn't, open a browser and go to **http://192.168.4.1**.
-- Pick your Wi-Fi network, type your password, and save. The device restarts and joins your network.
+- Tap your Wi-Fi network in the list (or type its name), type your password, and click **Save**. The device restarts and joins your network.
+
+<img src="/images/manual_4_hotspot_wifi.png" width="500" alt="Hotspot page at 192.168.4.1 with the SSID and Password boxes and the Save button">
 
 Step by step pictures are on [Reconnect after Factory Reset](https://docs.asc.com/SlumberTekReconnect.html). It's written for SlumberTek, but TrampleTek Blue works the same way, only the hotspot name is different.
 
@@ -136,11 +149,17 @@ Step by step pictures are on [Reconnect after Factory Reset](https://docs.asc.co
 
 ## 5) Add the device to Home Assistant
 
-- Go to **Settings → Devices & services**. Your device should show up under **Discovered** as **SlumberTek xxxxxx** or **TTBlue xxxxxx**.
-- Click **Add**, then **Submit**, pick an area, and click **Finish**. There's no encryption key to enter.
+- Go to **Settings → Devices & services**. Your device should show up under **Discovered** as **SlumberTek xxxxxx** or **TTBlue xxxxxx**. Click **Add**.
 
-<!-- SCREENSHOT: images/manual_5_discovered.png
-     ESPHome integration page showing the device under Discovered with the Add button -->
+<img src="/images/manual_5_discovered.png" width="500" alt="Discovered SlumberTek with the Add button">
+
+- Click **Submit**. There's no encryption key to enter.
+
+<img src="/images/manual_5b_submit.png" width="450" alt="Discovered ESPHome device, Submit button">
+
+- Change the name if you like, pick an area, and click **Finish**.
+
+<img src="/images/manual_5c_name_area.png" width="450" alt="Name and assign: device name, area and Finish button">
 
 **Don't see it?** Open the **ESPHome** integration, click **Add device**, and type the device's address: `slumbertek-xxxxxx.local` or `ttblue-xxxxxx.local` (xxxxxx is the end of the MAC address), or its IP address from your router. Leave the port at 6053.
 
