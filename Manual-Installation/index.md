@@ -54,10 +54,6 @@ substitutions:
 
 packages:
   asc: github://AppliedSensorCo/ASC-product-code/SlumberTek/SlumberTek_ESPHome.yaml@main
-
-wifi:
-  ssid: !remove
-  password: !remove
 ```
 
 **TrampleTek Blue**
@@ -69,10 +65,6 @@ substitutions:
 
 packages:
   asc: github://AppliedSensorCo/ASC-product-code/TrampleTekBlue/TrampleTek_WebUSB_ESPHome.yaml@main
-
-wifi:
-  ssid: !remove
-  password: !remove
 ```
 
 Click **Save**.
@@ -83,7 +75,7 @@ Click **Save**.
 - **`packages:`** pulls ASC's firmware straight from our GitHub, the same code Easy Mode installs.
 - **`name:`** please leave this one as it is. It's used behind the scenes, and changing it can cause problems.
 - **`friendly_name:`** you can change this to something like `Master Bed` if you want. Home Assistant will show it as **Master Bed xxxxxx**. You can also just rename the device in Home Assistant later.
-- **`!remove`** keeps your Wi-Fi out of the firmware. You'll give the device your Wi-Fi in step 4 instead, and that's what lets future firmware updates keep your Wi-Fi.
+- **No Wi-Fi lines?** That's on purpose. You'll give the device your Wi-Fi in step 4 instead, and that's what lets future firmware updates keep your Wi-Fi.
 
 ---
 
