@@ -34,6 +34,8 @@ The PORT should be 6053 (that's ESPHome's default port), but your IP address is 
 
 ### Option #1 for finding your device's IP:
 
+> **Note:** SlumberTek 0.3.4 removed "Visit Device" to fix a Wi-Fi over USB bug. It will hopefully return in a future ESPHome Builder update.
+
 If you see this dialog box (or maybe a similiar one with more options) click on "Visit Device":
 
 <img src="images/Visit_device.png" width="400">
